@@ -1,0 +1,16 @@
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.ipch
+*.pdb
+*.obj
+*.exe
+*.ilk
+*.log
+*.tlog
+*.vcxproj.filters.user
+packages/
